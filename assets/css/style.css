@@ -11,7 +11,11 @@ a {
 }
 
 body {
-    background: #141414;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(circle at 20% 20%, #1f2a44, transparent 40%),
+        radial-gradient(circle at 80% 80%, #1c4171, transparent 40%), #0b0f18;
 }
 
 .center {
@@ -28,6 +32,7 @@ body {
     background: transparent;
     padding: 20px;
     border: 1px solid #fff;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 
 .image {
@@ -66,6 +71,30 @@ img {
 
 .content p {
     font-size: 0.9rem;
+}
+
+/* ================= BUTTON ================= */
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 999px;
+    border: none;
+    display: inline-block;
+    margin-top: 30px;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+
+    background: linear-gradient(120deg, #4168cb, #709cee);
+    box-shadow: 0 10px 30px rgba(104, 138, 232, 0.5);
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(76, 108, 194, 0.7);
 }
 
 .box:hover .image {
